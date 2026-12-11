@@ -753,3 +753,7 @@ color: #f39c12;
 transition:.3s ease all;
 }
 }
+
+.publications #education-timeline {
+  text-align: left;
+}
